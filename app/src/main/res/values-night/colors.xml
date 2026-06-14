@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6366f1</color>
+    <color name="primary_variant">#818cf8</color>
+    <color name="secondary">#3b82f6</color>
+    <color name="accent">#22c55e</color>
+    <color name="error">#f87171</color>
+    <color name="background">#0f172a</color>
+    <color name="surface">#1e293b</color>
+    <color name="text_main">#f8fafc</color>
+    <color name="text_muted">#94a3b8</color>
+    <color name="border">#334155</color>
+    <color name="seat_available">#334155</color>
+    <color name="seat_booked">#991b1b</color>
+</resources>
